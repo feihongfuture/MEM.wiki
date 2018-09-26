@@ -1,4 +1,4 @@
-# Electronic textbook
+# Electronic textbooks
 * 人力资源管理 （第12版）_中国人民大学出版社.pdf
 * 公司财务原理（英文原书第10版）_机械工业出版社.pdf
 * 定量分析方法（第1版）_南京大学出版社.pdf
